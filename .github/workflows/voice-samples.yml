@@ -1,0 +1,33 @@
+# Ink & Pip — образцы русских голосов Silero (mp3) → GitHub Release.
+#   Запуск: Actions → "Voice samples" → Run workflow (или push в ветку voice-samples).
+name: Voice samples
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [voice-samples]
+    paths: ['tools/silero_samples.py', '.github/workflows/voice-samples.yml']
+
+permissions:
+  contents: write
+
+jobs:
+  silero:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - run: |
+          pip install -q torch --index-url https://download.pytorch.org/whl/cpu
+          pip install -q silero silero-stress numpy soundfile omegaconf
+      - run: python tools/silero_samples.py
+      - name: Publish release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          TAG="voices-silero-r${{ github.run_number }}"
+          gh release create "$TAG" out/silero_picks.mp3 out/silero_all_ru.mp3 out/speakers.md --target "${{ github.sha }}" --title "Silero voice samples (run ${{ github.run_number }})" --notes-file out/speakers.md
+          echo "https://github.com/${{ github.repository }}/releases/tag/$TAG" >> "$GITHUB_STEP_SUMMARY"
