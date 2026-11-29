@@ -4,9 +4,13 @@ name: Voice samples
 
 on:
   workflow_dispatch:
+    inputs:
+      script:
+        description: "Script in tools/"
+        default: "silero_dialogue.py"
   push:
     branches: [voice-samples]
-    paths: ['tools/silero_samples.py', '.github/workflows/voice-samples.yml']
+    paths: ['tools/silero_*.py', '.github/workflows/voice-samples.yml']
 
 permissions:
   contents: write
@@ -23,11 +27,11 @@ jobs:
       - run: |
           pip install -q torch --index-url https://download.pytorch.org/whl/cpu
           pip install -q silero silero-stress numpy soundfile omegaconf
-      - run: python tools/silero_samples.py
+      - run: python tools/${{ github.event.inputs.script || 'silero_dialogue.py' }}
       - name: Publish release
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           TAG="voices-silero-r${{ github.run_number }}"
-          gh release create "$TAG" out/silero_picks.mp3 out/silero_all_ru.mp3 out/speakers.md --target "${{ github.sha }}" --title "Silero voice samples (run ${{ github.run_number }})" --notes-file out/speakers.md
+          gh release create "$TAG" $(ls out/*.mp3 out/*.zip out/*.md 2>/dev/null) --target "${{ github.sha }}" --title "Silero voice samples (run ${{ github.run_number }})" --notes-file $(ls out/*.md | head -1)
           echo "https://github.com/${{ github.repository }}/releases/tag/$TAG" >> "$GITHUB_STEP_SUMMARY"
