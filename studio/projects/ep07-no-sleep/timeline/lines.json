@@ -1,0 +1,906 @@
+{
+ "lines": [
+  {
+   "who": "PIP",
+   "text": "Ink, I've made a decision. I'm never sleeping again.",
+   "start": 0.08,
+   "end": 2.437,
+   "section": "HOOK"
+  },
+  {
+   "who": "INK",
+   "text": "Never? Not even tonight?",
+   "start": 2.577,
+   "end": 3.645,
+   "section": "HOOK"
+  },
+  {
+   "who": "PIP",
+   "text": "Sleep is a total waste of time. You just lie there doing nothing.",
+   "start": 3.785,
+   "end": 6.724,
+   "section": "HOOK"
+  },
+  {
+   "who": "INK",
+   "text": "You know you spend about one third of your whole life asleep?",
+   "start": 6.864,
+   "end": 9.654,
+   "section": "HOOK"
+  },
+  {
+   "who": "PIP",
+   "text": "A third? That's ridiculous. How much is that?",
+   "start": 9.794,
+   "end": 11.726,
+   "section": "HOOK"
+  },
+  {
+   "who": "INK",
+   "text": "If you live to seventy-five, that's around twenty-five years. With your eyes closed. That's more than twice as long as you've been alive.",
+   "start": 11.866,
+   "end": 18.684,
+   "section": "HOOK"
+  },
+  {
+   "who": "PIP",
+   "text": "Twenty-five years! Think of all the games I could finish!",
+   "start": 18.824,
+   "end": 21.293,
+   "section": "HOOK"
+  },
+  {
+   "who": "INK",
+   "text": "Okay. Let's test it. No sleep, starting right now. But we're watching from the inside.",
+   "start": 21.433,
+   "end": 25.966,
+   "section": "HOOK"
+  },
+  {
+   "who": "PIP",
+   "text": "The inside of what?",
+   "start": 26.106,
+   "end": 27.029,
+   "section": "HOOK"
+  },
+  {
+   "who": "INK",
+   "text": "Of your head. Hold still, this might tickle.",
+   "start": 27.169,
+   "end": 29.224,
+   "section": "HOOK"
+  },
+  {
+   "who": "PIP",
+   "text": "Whoa! Is this my brain? It's like a glowing jungle!",
+   "start": 29.724,
+   "end": 32.026,
+   "section": "TITLE"
+  },
+  {
+   "who": "INK",
+   "text": "Welcome inside. Every one of these trees is a nerve cell, a neuron. You have about eighty-six billion of them. That's about ten times more than all the people on Earth.",
+   "start": 32.166,
+   "end": 41.743,
+   "section": "TITLE"
+  },
+  {
+   "who": "PIP",
+   "text": "And they're all mine. So, what if I never slept?",
+   "start": 41.883,
+   "end": 43.894,
+   "section": "TITLE"
+  },
+  {
+   "who": "INK",
+   "text": "To answer that, we need to know why you get sleepy in the first place. Look at the floor.",
+   "start": 44.034,
+   "end": 48.428,
+   "section": "TITLE"
+  },
+  {
+   "who": "PIP",
+   "text": "Little glowing balls. Like snow. Where are they coming from?",
+   "start": 48.568,
+   "end": 51.197,
+   "section": "TITLE"
+  },
+  {
+   "who": "INK",
+   "text": "Your neurons are working all day. And while they work, they leave behind a chemical called adenosine. It's a normal leftover from using energy.",
+   "start": 51.337,
+   "end": 59.192,
+   "section": "TITLE"
+  },
+  {
+   "who": "PIP",
+   "text": "Adeno-what?",
+   "start": 59.332,
+   "end": 59.96,
+   "section": "TITLE"
+  },
+  {
+   "who": "INK",
+   "text": "Adenosine. Think of it as sleep snow. Every hour you're awake, more of it piles up.",
+   "start": 60.1,
+   "end": 64.546,
+   "section": "TITLE"
+  },
+  {
+   "who": "PIP",
+   "text": "And when there's a lot of snow?",
+   "start": 64.686,
+   "end": 65.772,
+   "section": "TITLE"
+  },
+  {
+   "who": "INK",
+   "text": "You feel heavy, slow and yawny. Scientists call it sleep pressure. And the longer you stay awake, the stronger it gets.",
+   "start": 65.912,
+   "end": 72.355,
+   "section": "TITLE"
+  },
+  {
+   "who": "PIP",
+   "text": "Easy. I'll just drink a cola. Or my dad's coffee.",
+   "start": 72.495,
+   "end": 74.956,
+   "section": "TITLE"
+  },
+  {
+   "who": "INK",
+   "text": "You see, caffeine is a trick. It doesn't melt the snow. It plugs the little doors that feel the snow.",
+   "start": 75.096,
+   "end": 80.473,
+   "section": "TITLE"
+  },
+  {
+   "who": "PIP",
+   "text": "So the snow is still there?",
+   "start": 80.613,
+   "end": 81.638,
+   "section": "TITLE"
+  },
+  {
+   "who": "INK",
+   "text": "All of it. Your brain just can't feel it for a while. Caffeine stays in your body for hours. About half of it is still there five hours later.",
+   "start": 81.778,
+   "end": 89.298,
+   "section": "TITLE"
+  },
+  {
+   "who": "PIP",
+   "text": "And when the caffeine wears off?",
+   "start": 89.438,
+   "end": 90.582,
+   "section": "TITLE"
+  },
+  {
+   "who": "INK",
+   "text": "All that snow lands on you at once. That's the crash.",
+   "start": 90.722,
+   "end": 93.382,
+   "section": "TITLE"
+  },
+  {
+   "who": "PIP",
+   "text": "Okay, so sleep pressure. But what does sleep actually do? It still looks like nothing.",
+   "start": 93.522,
+   "end": 97.391,
+   "section": "TITLE"
+  },
+  {
+   "who": "INK",
+   "text": "Let me fast-forward to a normal night. When you sleep, this happens.",
+   "start": 97.531,
+   "end": 100.864,
+   "section": "TITLE"
+  },
+  {
+   "who": "PIP",
+   "text": "Hey, the trees are moving apart! And here comes a wave!",
+   "start": 101.364,
+   "end": 103.831,
+   "section": "THE NIGHT SHIFT"
+  },
+  {
+   "who": "INK",
+   "text": "This is the night shift. When you're asleep, the spaces between your brain cells get wider. Scientists saw them grow by about sixty percent in sleeping mice.",
+   "start": 103.971,
+   "end": 112.547,
+   "section": "THE NIGHT SHIFT"
+  },
+  {
+   "who": "PIP",
+   "text": "And the wave?",
+   "start": 112.687,
+   "end": 113.278,
+   "section": "THE NIGHT SHIFT"
+  },
+  {
+   "who": "INK",
+   "text": "Brain fluid rinses through those spaces and washes the waste away. Including some sticky stuff that's bad for your brain if it builds up. Scientists think this cleaning is one of the big reasons we sleep at all.",
+   "start": 113.418,
+   "end": 124.522,
+   "section": "THE NIGHT SHIFT"
+  },
+  {
+   "who": "PIP",
+   "text": "My brain takes a shower while I sleep? Gross. And cool.",
+   "start": 124.662,
+   "end": 127.312,
+   "section": "THE NIGHT SHIFT"
+  },
+  {
+   "who": "INK",
+   "text": "And there's a second job. Look at those golden lights flying away.",
+   "start": 127.452,
+   "end": 130.788,
+   "section": "THE NIGHT SHIFT"
+  },
+  {
+   "who": "PIP",
+   "text": "They look like fireflies. Where are they going?",
+   "start": 130.928,
+   "end": 132.825,
+   "section": "THE NIGHT SHIFT"
+  },
+  {
+   "who": "INK",
+   "text": "Those are memories from today. During the day, they're saved in a little notebook deep in your brain called the hippocampus.",
+   "start": 132.965,
+   "end": 138.967,
+   "section": "THE NIGHT SHIFT"
+  },
+  {
+   "who": "PIP",
+   "text": "Hippo-campus? There's a hippo in my head?",
+   "start": 139.107,
+   "end": 140.891,
+   "section": "THE NIGHT SHIFT"
+  },
+  {
+   "who": "INK",
+   "text": "It's Greek for seahorse, because of its shape. At night, the important memories get copied from the notebook into the big library.",
+   "start": 141.031,
+   "end": 147.624,
+   "section": "THE NIGHT SHIFT"
+  },
+  {
+   "who": "PIP",
+   "text": "So sleep is like pressing save in a game.",
+   "start": 147.764,
+   "end": 149.645,
+   "section": "THE NIGHT SHIFT"
+  },
+  {
+   "who": "INK",
+   "text": "Exactly. And when you stay up all night, the notebook stays full. The next day, new things just don't fit. It's like trying to write in a notebook with no empty pages.",
+   "start": 149.785,
+   "end": 158.829,
+   "section": "THE NIGHT SHIFT"
+  },
+  {
+   "who": "PIP",
+   "text": "Does all of that happen at once?",
+   "start": 158.969,
+   "end": 160.26,
+   "section": "THE NIGHT SHIFT"
+  },
+  {
+   "who": "INK",
+   "text": "In rounds. Every night you go through about four to six sleep cycles. Each one takes roughly an hour and a half.",
+   "start": 160.4,
+   "end": 166.534,
+   "section": "THE NIGHT SHIFT"
+  },
+  {
+   "who": "PIP",
+   "text": "Like levels in a game?",
+   "start": 166.674,
+   "end": 167.659,
+   "section": "THE NIGHT SHIFT"
+  },
+  {
+   "who": "INK",
+   "text": "Kind of. First light sleep, then deep sleep, when most of the washing happens. And then dream sleep, called REM.",
+   "start": 167.799,
+   "end": 173.94,
+   "section": "THE NIGHT SHIFT"
+  },
+  {
+   "who": "PIP",
+   "text": "REM? Like the sound a robot makes?",
+   "start": 174.08,
+   "end": 175.67,
+   "section": "THE NIGHT SHIFT"
+  },
+  {
+   "who": "INK",
+   "text": "It stands for rapid eye movement. Your eyes dart around under your eyelids, and that's when you have your wildest dreams.",
+   "start": 175.81,
+   "end": 182.21,
+   "section": "THE NIGHT SHIFT"
+  },
+  {
+   "who": "PIP",
+   "text": "So that's why I dreamed about a flying pizza last night.",
+   "start": 182.35,
+   "end": 184.803,
+   "section": "THE NIGHT SHIFT"
+  },
+  {
+   "who": "INK",
+   "text": "Your brain was busy sorting your day. Pizza included.",
+   "start": 184.943,
+   "end": 187.701,
+   "section": "THE NIGHT SHIFT"
+  },
+  {
+   "who": "PIP",
+   "text": "Okay, the shower and the save button. Now show me what happens if I skip it.",
+   "start": 187.841,
+   "end": 191.261,
+   "section": "THE NIGHT SHIFT"
+  },
+  {
+   "who": "INK",
+   "text": "Back to our experiment. No sleep. Let's fast-forward.",
+   "start": 191.401,
+   "end": 194.265,
+   "section": "THE NIGHT SHIFT"
+  },
+  {
+   "who": "PIP",
+   "text": "Why is it so dark in here? And why is there so much snow?",
+   "start": 196.265,
+   "end": 198.722,
+   "section": "HOUR 24"
+  },
+  {
+   "who": "INK",
+   "text": "You've now been awake for twenty-four hours. Nobody washed it away.",
+   "start": 198.862,
+   "end": 202.341,
+   "section": "HOUR 24"
+  },
+  {
+   "who": "PIP",
+   "text": "I feel fine. Mostly. Hey, what was that? Everything went black!",
+   "start": 202.481,
+   "end": 205.505,
+   "section": "HOUR 24"
+  },
+  {
+   "who": "INK",
+   "text": "That was a microsleep. Parts of your brain switched off for a few seconds. Even with your eyes open. It can even happen in the middle of a sentence.",
+   "start": 205.645,
+   "end": 213.513,
+   "section": "HOUR 24"
+  },
+  {
+   "who": "PIP",
+   "text": "I didn't even notice!",
+   "start": 213.653,
+   "end": 214.627,
+   "section": "HOUR 24"
+  },
+  {
+   "who": "INK",
+   "text": "That's the scary part. People usually don't notice. Now imagine that happening to a driver.",
+   "start": 214.767,
+   "end": 219.704,
+   "section": "HOUR 24"
+  },
+  {
+   "who": "PIP",
+   "text": "Oh no.",
+   "start": 219.844,
+   "end": 220.306,
+   "section": "HOUR 24"
+  },
+  {
+   "who": "INK",
+   "text": "After about seventeen hours awake, people drive about as badly as someone who has had alcohol. After a full day awake, it's even worse. Over the legal limit in many countries.",
+   "start": 220.446,
+   "end": 230.468,
+   "section": "HOUR 24"
+  },
+  {
+   "who": "PIP",
+   "text": "So tired drivers are like drunk drivers?",
+   "start": 230.608,
+   "end": 232.528,
+   "section": "HOUR 24"
+  },
+  {
+   "who": "INK",
+   "text": "In tests, yes. That's why pilots and truck drivers have strict rules about rest. Driving while very tired causes lots of crashes every year.",
+   "start": 232.668,
+   "end": 240.594,
+   "section": "HOUR 24"
+  },
+  {
+   "who": "PIP",
+   "text": "Why is that part of the forest glowing red? It looks angry.",
+   "start": 240.734,
+   "end": 243.363,
+   "section": "HOUR 24"
+  },
+  {
+   "who": "INK",
+   "text": "That's the amygdala, your emotion alarm. In one study, after a night without sleep, it reacted about sixty percent more strongly to upsetting pictures.",
+   "start": 243.503,
+   "end": 252.025,
+   "section": "HOUR 24"
+  },
+  {
+   "who": "PIP",
+   "text": "That explains why I want to yell at the snow right now!",
+   "start": 252.165,
+   "end": 254.513,
+   "section": "HOUR 24"
+  },
+  {
+   "who": "INK",
+   "text": "That's the tiredness talking. And have you noticed you're hungry?",
+   "start": 254.653,
+   "end": 257.477,
+   "section": "HOUR 24"
+  },
+  {
+   "who": "PIP",
+   "text": "Now that you mention it, I could eat a whole bucket of fries.",
+   "start": 257.617,
+   "end": 260.155,
+   "section": "HOUR 24"
+  },
+  {
+   "who": "INK",
+   "text": "Not surprising. When you don't sleep enough, your body makes more of a hunger signal and less of the signal that says you're full.",
+   "start": 260.295,
+   "end": 266.815,
+   "section": "HOUR 24"
+  },
+  {
+   "who": "PIP",
+   "text": "So no sleep makes me grumpy and hungry. I'm a hungry monster.",
+   "start": 266.955,
+   "end": 269.98,
+   "section": "HOUR 24"
+  },
+  {
+   "who": "INK",
+   "text": "And there's more. Your body's defenders get weaker, too.",
+   "start": 270.12,
+   "end": 272.714,
+   "section": "HOUR 24"
+  },
+  {
+   "who": "PIP",
+   "text": "What defenders?",
+   "start": 272.854,
+   "end": 273.533,
+   "section": "HOUR 24"
+  },
+  {
+   "who": "INK",
+   "text": "Your immune system. In one experiment, scientists dripped cold viruses into people's noses.",
+   "start": 273.673,
+   "end": 278.93,
+   "section": "HOUR 24"
+  },
+  {
+   "who": "PIP",
+   "text": "Ew! Why would anyone volunteer for that?",
+   "start": 279.07,
+   "end": 280.837,
+   "section": "HOUR 24"
+  },
+  {
+   "who": "INK",
+   "text": "For science. People who usually slept less than six hours were about four times more likely to catch the cold.",
+   "start": 280.977,
+   "end": 287.013,
+   "section": "HOUR 24"
+  },
+  {
+   "who": "PIP",
+   "text": "Ink, why is there a giant football floating over there?",
+   "start": 287.513,
+   "end": 289.834,
+   "section": "DAY 4"
+  },
+  {
+   "who": "INK",
+   "text": "There isn't. It's day four. Your brain is starting to dream while you're still awake.",
+   "start": 289.974,
+   "end": 294.162,
+   "section": "DAY 4"
+  },
+  {
+   "who": "PIP",
+   "text": "You mean I'm seeing things?",
+   "start": 294.302,
+   "end": 295.345,
+   "section": "DAY 4"
+  },
+  {
+   "who": "INK",
+   "text": "Hallucinations. Has anyone really tried this? Yes. In nineteen sixty-four, in San Diego, a seventeen-year-old named Randy Gardner stayed awake for a school science fair.",
+   "start": 295.485,
+   "end": 305.88,
+   "section": "DAY 4"
+  },
+  {
+   "who": "PIP",
+   "text": "How long did he last?",
+   "start": 306.02,
+   "end": 307.042,
+   "section": "DAY 4"
+  },
+  {
+   "who": "INK",
+   "text": "Two hundred sixty-four hours. That's eleven days.",
+   "start": 307.182,
+   "end": 309.92,
+   "section": "DAY 4"
+  },
+  {
+   "who": "PIP",
+   "text": "Eleven days?! What happened to him?",
+   "start": 310.06,
+   "end": 311.597,
+   "section": "DAY 4"
+  },
+  {
+   "who": "INK",
+   "text": "By day four, he believed he was a famous football player. Later, he couldn't remember things for more than a few seconds, and he found it hard to speak. He also got moody and very grumpy.",
+   "start": 311.737,
+   "end": 321.97,
+   "section": "DAY 4"
+  },
+  {
+   "who": "PIP",
+   "text": "That doesn't sound like a fun science fair.",
+   "start": 322.11,
+   "end": 323.756,
+   "section": "DAY 4"
+  },
+  {
+   "who": "INK",
+   "text": "It wasn't. And it's dangerous. That's why the Guinness World Records stopped accepting records for staying awake.",
+   "start": 323.896,
+   "end": 329.703,
+   "section": "DAY 4"
+  },
+  {
+   "who": "PIP",
+   "text": "Okay, I won't try for eleven. But I could train myself to need less sleep, right? Like training muscles.",
+   "start": 329.843,
+   "end": 334.904,
+   "section": "DAY 4"
+  },
+  {
+   "who": "INK",
+   "text": "That's a myth. A famous experiment tested it. For two weeks, people were allowed to sleep only six hours a night.",
+   "start": 335.044,
+   "end": 340.93,
+   "section": "DAY 4"
+  },
+  {
+   "who": "PIP",
+   "text": "Six hours doesn't sound so bad.",
+   "start": 341.07,
+   "end": 342.561,
+   "section": "DAY 4"
+  },
+  {
+   "who": "INK",
+   "text": "By the end, their attention was as bad as people who had stayed awake for one or two whole nights.",
+   "start": 342.701,
+   "end": 347.452,
+   "section": "DAY 4"
+  },
+  {
+   "who": "PIP",
+   "text": "Then they must have felt terrible.",
+   "start": 347.592,
+   "end": 348.772,
+   "section": "DAY 4"
+  },
+  {
+   "who": "INK",
+   "text": "Here's the weird part. They felt only a little sleepy. Their brains got worse, but they didn't notice.",
+   "start": 348.912,
+   "end": 354.006,
+   "section": "DAY 4"
+  },
+  {
+   "who": "PIP",
+   "text": "So you can't get used to it. You just stop noticing.",
+   "start": 354.146,
+   "end": 356.356,
+   "section": "DAY 4"
+  },
+  {
+   "who": "INK",
+   "text": "Exactly. There are a few rare people with special genes who need less sleep. But it's very rare. Most of us need seven to nine hours. Kids and teens need even more.",
+   "start": 356.496,
+   "end": 366.022,
+   "section": "DAY 4"
+  },
+  {
+   "who": "PIP",
+   "text": "But some animals never sleep, right? I heard that somewhere.",
+   "start": 366.162,
+   "end": 368.632,
+   "section": "DAY 4"
+  },
+  {
+   "who": "INK",
+   "text": "Good question. Let's go and see the champions of not sleeping.",
+   "start": 368.772,
+   "end": 371.726,
+   "section": "DAY 4"
+  },
+  {
+   "who": "PIP",
+   "text": "We're on the sea! At night! Is that a dolphin?",
+   "start": 372.226,
+   "end": 374.215,
+   "section": "THE SLEEPLESS SEA"
+  },
+  {
+   "who": "INK",
+   "text": "A dolphin taking a nap. Look closely. One eye is closed, and one eye is open.",
+   "start": 374.355,
+   "end": 378.765,
+   "section": "THE SLEEPLESS SEA"
+  },
+  {
+   "who": "PIP",
+   "text": "It's winking at me!",
+   "start": 378.905,
+   "end": 379.705,
+   "section": "THE SLEEPLESS SEA"
+  },
+  {
+   "who": "INK",
+   "text": "It's sleeping with half of its brain. One side sleeps, the other side stays awake to swim, breathe and watch for danger. That way, it never forgets to come up for air.",
+   "start": 379.845,
+   "end": 389.22,
+   "section": "THE SLEEPLESS SEA"
+  },
+  {
+   "who": "PIP",
+   "text": "Half asleep, half awake. Like me in math class.",
+   "start": 389.36,
+   "end": 391.648,
+   "section": "THE SLEEPLESS SEA"
+  },
+  {
+   "who": "INK",
+   "text": "Then they swap sides. And look up there. Those are frigatebirds.",
+   "start": 391.788,
+   "end": 394.839,
+   "section": "THE SLEEPLESS SEA"
+  },
+  {
+   "who": "PIP",
+   "text": "They're just gliding. Don't they ever land?",
+   "start": 394.979,
+   "end": 396.71,
+   "section": "THE SLEEPLESS SEA"
+  },
+  {
+   "who": "INK",
+   "text": "They can stay over the ocean for weeks without landing. Scientists put tiny brain sensors on them to find out how they sleep. Some of them stayed in the air for ten days straight.",
+   "start": 396.85,
+   "end": 405.862,
+   "section": "THE SLEEPLESS SEA"
+  },
+  {
+   "who": "PIP",
+   "text": "And?",
+   "start": 406.002,
+   "end": 406.308,
+   "section": "THE SLEEPLESS SEA"
+  },
+  {
+   "who": "INK",
+   "text": "In the air, they slept only about forty-two minutes a day. In naps of about twelve seconds. Often with half the brain at a time.",
+   "start": 406.448,
+   "end": 413.292,
+   "section": "THE SLEEPLESS SEA"
+  },
+  {
+   "who": "PIP",
+   "text": "Twelve-second naps! So they're the real champions!",
+   "start": 413.432,
+   "end": 415.571,
+   "section": "THE SLEEPLESS SEA"
+  },
+  {
+   "who": "INK",
+   "text": "But here's the twist. Back on land, the same birds slept for more than twelve hours a day.",
+   "start": 415.711,
+   "end": 420.332,
+   "section": "THE SLEEPLESS SEA"
+  },
+  {
+   "who": "PIP",
+   "text": "So even the champions catch up.",
+   "start": 420.472,
+   "end": 421.856,
+   "section": "THE SLEEPLESS SEA"
+  },
+  {
+   "who": "INK",
+   "text": "Even them. Every animal that's been carefully studied sleeps in some way. Even fruit flies and jellyfish have a kind of rest.",
+   "start": 421.996,
+   "end": 428.852,
+   "section": "THE SLEEPLESS SEA"
+  },
+  {
+   "who": "PIP",
+   "text": "Who's the sleepiest animal, then?",
+   "start": 428.992,
+   "end": 430.319,
+   "section": "THE SLEEPLESS SEA"
+  },
+  {
+   "who": "INK",
+   "text": "Bats are near the top. Little brown bats can sleep around twenty hours a day.",
+   "start": 430.459,
+   "end": 434.385,
+   "section": "THE SLEEPLESS SEA"
+  },
+  {
+   "who": "PIP",
+   "text": "Twenty hours! That's my dream job.",
+   "start": 434.525,
+   "end": 436.256,
+   "section": "THE SLEEPLESS SEA"
+  },
+  {
+   "who": "INK",
+   "text": "And giraffes are near the bottom. In zoos, they often sleep less than five hours, mostly in short naps, standing up.",
+   "start": 436.396,
+   "end": 442.84,
+   "section": "THE SLEEPLESS SEA"
+  },
+  {
+   "who": "PIP",
+   "text": "Standing up? I can't even sleep sitting in a car.",
+   "start": 442.98,
+   "end": 445.12,
+   "section": "THE SLEEPLESS SEA"
+  },
+  {
+   "who": "PIP",
+   "text": "Can people sleep with half a brain?",
+   "start": 445.2,
+   "end": 446.641,
+   "section": "THE SLEEPLESS SEA"
+  },
+  {
+   "who": "INK",
+   "text": "A little bit, actually. On your first night in a new place, one side of your brain stays more alert than the other. Like a night guard.",
+   "start": 446.781,
+   "end": 453.575,
+   "section": "THE SLEEPLESS SEA"
+  },
+  {
+   "who": "PIP",
+   "text": "That's why I always sleep badly at grandma's!",
+   "start": 453.715,
+   "end": 455.598,
+   "section": "THE SLEEPLESS SEA"
+  },
+  {
+   "who": "PIP",
+   "text": "Ink, I'm back in my room. And I'm so tired.",
+   "start": 456.098,
+   "end": 458.293,
+   "section": "BACK HOME"
+  },
+  {
+   "who": "INK",
+   "text": "Good news. Randy Gardner was okay. After eleven days, he slept about fourteen hours, and he woke up feeling much better.",
+   "start": 458.433,
+   "end": 465.398,
+   "section": "BACK HOME"
+  },
+  {
+   "who": "PIP",
+   "text": "Only fourteen? He missed way more than that.",
+   "start": 465.538,
+   "end": 467.441,
+   "section": "BACK HOME"
+  },
+  {
+   "who": "INK",
+   "text": "That's the twist. Your brain doesn't pay back every hour. It catches up on the deepest, most important sleep first. Lots of deep sleep, and lots of dream sleep.",
+   "start": 467.581,
+   "end": 476.293,
+   "section": "BACK HOME"
+  },
+  {
+   "who": "PIP",
+   "text": "So sleep isn't a waste of time after all.",
+   "start": 476.433,
+   "end": 478.412,
+   "section": "BACK HOME"
+  },
+  {
+   "who": "INK",
+   "text": "It's your brain's busiest shift. Cleaning, saving and recharging.",
+   "start": 478.552,
+   "end": 482.009,
+   "section": "BACK HOME"
+  },
+  {
+   "who": "PIP",
+   "text": "Then I'm going to bed. Right now. In the middle of the morning.",
+   "start": 482.149,
+   "end": 484.814,
+   "section": "BACK HOME"
+  },
+  {
+   "who": "INK",
+   "text": "Sweet dreams. The games will still be there tomorrow.",
+   "start": 484.954,
+   "end": 487.685,
+   "section": "BACK HOME"
+  },
+  {
+   "who": "PIP",
+   "text": "If you liked this trip inside my brain, subscribe!",
+   "start": 487.825,
+   "end": 490.001,
+   "section": "BACK HOME"
+  },
+  {
+   "who": "INK",
+   "text": "And tell us in the comments: what should we change next?",
+   "start": 490.141,
+   "end": 492.759,
+   "section": "BACK HOME"
+  }
+ ],
+ "sections": [
+  {
+   "title": "HOOK",
+   "t": 0.08
+  },
+  {
+   "title": "TITLE",
+   "t": 29.724
+  },
+  {
+   "title": "THE NIGHT SHIFT",
+   "t": 101.364
+  },
+  {
+   "title": "mid-roll"
+  },
+  {
+   "title": "HOUR 24",
+   "t": 196.265
+  },
+  {
+   "title": "DAY 4",
+   "t": 287.513
+  },
+  {
+   "title": "THE SLEEPLESS SEA",
+   "t": 372.226
+  },
+  {
+   "title": "BACK HOME",
+   "t": 456.098
+  }
+ ],
+ "duration": 496.259
+}

@@ -1,0 +1,403 @@
+{
+ "title": "What If You Never Slept?",
+ "duration": 496.259,
+ "shots": [
+  {
+   "id": "s001",
+   "start": 0.0,
+   "end": 29.42,
+   "line": "Ink, I've made a decision. I'm never sleeping again. Never? Not even tonight? Sleep is a total waste of time. You just lie there doing nothing. You know you spend about one third of your whole life asleep? A third? That's ridiculous. How much is that? If you live to seventy-five, that's around twenty-five years. With your eyes closed. That's more than twice as long as you've been alive. Twenty-five years! Think of all the games I could finish! Okay. Let's test it. No sleep, starting right now. But we're watching from the inside. The inside of what? Of your head. Hold still, this might tickle.",
+   "scene": "room",
+   "kind": "room",
+   "params": {
+    "part": "start"
+   },
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.48,
+     "name": "pop",
+     "gain": -14
+    },
+    {
+     "at": 13.47,
+     "name": "hit",
+     "gain": -12
+    },
+    {
+     "at": 22.43,
+     "name": "hit",
+     "gain": -12
+    },
+    {
+     "at": 28.57,
+     "name": "whoosh",
+     "gain": -8
+    }
+   ],
+   "captions": true
+  },
+  {
+   "id": "s002",
+   "start": 29.42,
+   "end": 101.06,
+   "line": "Whoa! Is this my brain? It's like a glowing jungle! Welcome inside. Every one of these trees is a nerve cell, a neuron. You have about eighty-six billion of them. That's about ten times more than all the people on Earth. And they're all mine. So, what if I never slept? To answer that, we need to know why you get sleepy in the first place. Look at the floor. Little glowing balls. Like snow. Where are they coming from? Your neurons are working all day. And while they work, they leave behind a chemical called adenosine. It's a normal leftover from using energy. Adeno-what? Adenosine. Think of it as sleep snow. Every hour you're awake, more of it piles up. And when there's a lot of snow? You feel heavy, slow and yawny. Scientists call it sleep pressure. And the longer you stay awake, the stronger it gets. Easy. I'll just drink a cola. Or my dad's coffee. You see, caffeine is a trick. It doesn't melt the snow. It plugs the little doors that feel the snow. So the snow is still there? All of it. Your brain just can't feel it for a while. Caffeine stays in your body for hours. About half of it is still there five hours later. And when the caffeine wears off? All that snow lands on you at once. That's the crash. Okay, so sleep pressure. But what does sleep actually do? It still looks like nothing. Let me fast-forward to a normal night. When you sleep, this happens.",
+   "scene": "brain",
+   "kind": "brain",
+   "params": {
+    "mode": "day"
+   },
+   "in": {
+    "type": "fade",
+    "dur": 0.3
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "pop",
+     "gain": -12
+    },
+    {
+     "at": 4.95,
+     "name": "hit",
+     "gain": -14
+    },
+    {
+     "at": 13.86,
+     "name": "whoosh",
+     "gain": -12
+    },
+    {
+     "at": 24.52,
+     "name": "pop",
+     "gain": -12
+    },
+    {
+     "at": 38.09,
+     "name": "hit",
+     "gain": -12
+    },
+    {
+     "at": 48.08,
+     "name": "pop",
+     "gain": -14
+    },
+    {
+     "at": 48.68,
+     "name": "pop",
+     "gain": -14
+    },
+    {
+     "at": 62.0,
+     "name": "hit",
+     "gain": -8
+    },
+    {
+     "at": 69.31,
+     "name": "whoosh",
+     "gain": -12
+    }
+   ],
+   "captions": true
+  },
+  {
+   "id": "s003",
+   "start": 101.06,
+   "end": 195.96,
+   "line": "Hey, the trees are moving apart! And here comes a wave! This is the night shift. When you're asleep, the spaces between your brain cells get wider. Scientists saw them grow by about sixty percent in sleeping mice. And the wave? Brain fluid rinses through those spaces and washes the waste away. Including some sticky stuff that's bad for your brain if it builds up. Scientists think this cleaning is one of the big reasons we sleep at all. My brain takes a shower while I sleep? Gross. And cool. And there's a second job. Look at those golden lights flying away. They look like fireflies. Where are they going? Those are memories from today. During the day, they're saved in a little notebook deep in your brain called the hippocampus. Hippo-campus? There's a hippo in my head? It's Greek for seahorse, because of its shape. At night, the important memories get copied from the notebook into the big library. So sleep is like pressing save in a game. Exactly. And when you stay up all night, the notebook stays full. The next day, new things just don't fit. It's like trying to write in a notebook with no empty pages. Does all of that happen at once? In rounds. Every night you go through about four to six sleep cycles. Each one takes roughly an hour and a half. Like levels in a game? Kind of. First light sleep, then deep sleep, when most of the washing happens. And then dream sleep, called REM. REM? Like the sound a robot makes? It stands for rapid eye movement. Your eyes dart around under your eyelids, and that's when you have your wildest dreams. So that's why I dreamed about a flying pizza last night. Your brain was busy sorting your day. Pizza included. Okay, the shower and the save button. Now show me what happens if I skip it. Back to our experiment. No sleep. Let's fast-forward.",
+   "scene": "brain",
+   "kind": "brain",
+   "params": {
+    "mode": "wash"
+   },
+   "in": {
+    "type": "fade",
+    "dur": 0.3
+   },
+   "sfx": [
+    {
+     "at": 0.5,
+     "name": "whoosh",
+     "gain": -10
+    },
+    {
+     "at": 13.96,
+     "name": "whoosh",
+     "gain": -12
+    },
+    {
+     "at": 32.31,
+     "name": "pop",
+     "gain": -14
+    },
+    {
+     "at": 47.4,
+     "name": "hit",
+     "gain": -12
+    },
+    {
+     "at": 60.54,
+     "name": "pop",
+     "gain": -14
+    },
+    {
+     "at": 91.34,
+     "name": "whoosh",
+     "gain": -10
+    }
+   ],
+   "captions": true
+  },
+  {
+   "id": "s004",
+   "start": 195.96,
+   "end": 287.21,
+   "line": "Why is it so dark in here? And why is there so much snow? You've now been awake for twenty-four hours. Nobody washed it away. I feel fine. Mostly. Hey, what was that? Everything went black! That was a microsleep. Parts of your brain switched off for a few seconds. Even with your eyes open. It can even happen in the middle of a sentence. I didn't even notice! That's the scary part. People usually don't notice. Now imagine that happening to a driver. Oh no. After about seventeen hours awake, people drive about as badly as someone who has had alcohol. After a full day awake, it's even worse. Over the legal limit in many countries. So tired drivers are like drunk drivers? In tests, yes. That's why pilots and truck drivers have strict rules about rest. Driving while very tired causes lots of crashes every year. Why is that part of the forest glowing red? It looks angry. That's the amygdala, your emotion alarm. In one study, after a night without sleep, it reacted about sixty percent more strongly to upsetting pictures. That explains why I want to yell at the snow right now! That's the tiredness talking. And have you noticed you're hungry? Now that you mention it, I could eat a whole bucket of fries. Not surprising. When you don't sleep enough, your body makes more of a hunger signal and less of the signal that says you're full. So no sleep makes me grumpy and hungry. I'm a hungry monster. And there's more. Your body's defenders get weaker, too. What defenders? Your immune system. In one experiment, scientists dripped cold viruses into people's noses. Ew! Why would anyone volunteer for that? For science. People who usually slept less than six hours were about four times more likely to catch the cold.",
+   "scene": "brain",
+   "kind": "brain",
+   "params": {
+    "mode": "tired"
+   },
+   "in": {
+    "type": "fade",
+    "dur": 0.3
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "whoosh",
+     "gain": -16
+    },
+    {
+     "at": 8.22,
+     "name": "hit",
+     "gain": -8
+    },
+    {
+     "at": 10.09,
+     "name": "hit",
+     "gain": -12
+    },
+    {
+     "at": 25.09,
+     "name": "pop",
+     "gain": -14
+    },
+    {
+     "at": 29.09,
+     "name": "hit",
+     "gain": -12
+    },
+    {
+     "at": 47.84,
+     "name": "hit",
+     "gain": -10
+    },
+    {
+     "at": 56.6,
+     "name": "hit",
+     "gain": -10
+    },
+    {
+     "at": 77.91,
+     "name": "pop",
+     "gain": -14
+    },
+    {
+     "at": 88.62,
+     "name": "hit",
+     "gain": -12
+    }
+   ],
+   "captions": true
+  },
+  {
+   "id": "s005",
+   "start": 287.21,
+   "end": 371.93,
+   "line": "Ink, why is there a giant football floating over there? There isn't. It's day four. Your brain is starting to dream while you're still awake. You mean I'm seeing things? Hallucinations. Has anyone really tried this? Yes. In nineteen sixty-four, in San Diego, a seventeen-year-old named Randy Gardner stayed awake for a school science fair. How long did he last? Two hundred sixty-four hours. That's eleven days. Eleven days?! What happened to him? By day four, he believed he was a famous football player. Later, he couldn't remember things for more than a few seconds, and he found it hard to speak. He also got moody and very grumpy. That doesn't sound like a fun science fair. It wasn't. And it's dangerous. That's why the Guinness World Records stopped accepting records for staying awake. Okay, I won't try for eleven. But I could train myself to need less sleep, right? Like training muscles. That's a myth. A famous experiment tested it. For two weeks, people were allowed to sleep only six hours a night. Six hours doesn't sound so bad. By the end, their attention was as bad as people who had stayed awake for one or two whole nights. Then they must have felt terrible. Here's the weird part. They felt only a little sleepy. Their brains got worse, but they didn't notice. So you can't get used to it. You just stop noticing. Exactly. There are a few rare people with special genes who need less sleep. But it's very rare. Most of us need seven to nine hours. Kids and teens need even more. But some animals never sleep, right? I heard that somewhere. Good question. Let's go and see the champions of not sleeping.",
+   "scene": "brain",
+   "kind": "brain",
+   "params": {
+    "mode": "dream"
+   },
+   "in": {
+    "type": "fade",
+    "dur": 0.3
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "whoosh",
+     "gain": -14
+    },
+    {
+     "at": 8.48,
+     "name": "whoosh",
+     "gain": -14
+    },
+    {
+     "at": 19.87,
+     "name": "pop",
+     "gain": -12
+    },
+    {
+     "at": 38.69,
+     "name": "hit",
+     "gain": -12
+    },
+    {
+     "at": 45.13,
+     "name": "pop",
+     "gain": -12
+    },
+    {
+     "at": 67.34,
+     "name": "hit",
+     "gain": -10
+    },
+    {
+     "at": 82.96,
+     "name": "whoosh",
+     "gain": -10
+    }
+   ],
+   "captions": true
+  },
+  {
+   "id": "s006",
+   "start": 371.93,
+   "end": 455.8,
+   "line": "We're on the sea! At night! Is that a dolphin? A dolphin taking a nap. Look closely. One eye is closed, and one eye is open. It's winking at me! It's sleeping with half of its brain. One side sleeps, the other side stays awake to swim, breathe and watch for danger. That way, it never forgets to come up for air. Half asleep, half awake. Like me in math class. Then they swap sides. And look up there. Those are frigatebirds. They're just gliding. Don't they ever land? They can stay over the ocean for weeks without landing. Scientists put tiny brain sensors on them to find out how they sleep. Some of them stayed in the air for ten days straight. And? In the air, they slept only about forty-two minutes a day. In naps of about twelve seconds. Often with half the brain at a time. Twelve-second naps! So they're the real champions! But here's the twist. Back on land, the same birds slept for more than twelve hours a day. So even the champions catch up. Even them. Every animal that's been carefully studied sleeps in some way. Even fruit flies and jellyfish have a kind of rest. Who's the sleepiest animal, then? Bats are near the top. Little brown bats can sleep around twenty hours a day. Twenty hours! That's my dream job. And giraffes are near the bottom. In zoos, they often sleep less than five hours, mostly in short naps, standing up. Standing up? I can't even sleep sitting in a car. Can people sleep with half a brain? A little bit, actually. On your first night in a new place, one side of your brain stays more alert than the other. Like a night guard. That's why I always sleep badly at grandma's!",
+   "scene": "sea",
+   "kind": "sea",
+   "params": {},
+   "in": {
+    "type": "fade",
+    "dur": 0.3
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "whoosh",
+     "gain": -14
+    },
+    {
+     "at": 4.63,
+     "name": "pop",
+     "gain": -12
+    },
+    {
+     "at": 22.26,
+     "name": "pop",
+     "gain": -12
+    },
+    {
+     "at": 35.12,
+     "name": "pop",
+     "gain": -14
+    },
+    {
+     "at": 45.58,
+     "name": "hit",
+     "gain": -12
+    },
+    {
+     "at": 59.93,
+     "name": "pop",
+     "gain": -14
+    },
+    {
+     "at": 65.87,
+     "name": "pop",
+     "gain": -14
+    }
+   ],
+   "captions": true
+  },
+  {
+   "id": "s007",
+   "start": 455.8,
+   "end": 496.26,
+   "line": "Ink, I'm back in my room. And I'm so tired. Good news. Randy Gardner was okay. After eleven days, he slept about fourteen hours, and he woke up feeling much better. Only fourteen? He missed way more than that. That's the twist. Your brain doesn't pay back every hour. It catches up on the deepest, most important sleep first. Lots of deep sleep, and lots of dream sleep. So sleep isn't a waste of time after all. It's your brain's busiest shift. Cleaning, saving and recharging. Then I'm going to bed. Right now. In the middle of the morning. Sweet dreams. The games will still be there tomorrow. If you liked this trip inside my brain, subscribe! And tell us in the comments: what should we change next?",
+   "scene": "room",
+   "kind": "room",
+   "params": {
+    "part": "end"
+   },
+   "in": {
+    "type": "fade",
+    "dur": 0.3
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "whoosh",
+     "gain": -14
+    },
+    {
+     "at": 13.18,
+     "name": "hit",
+     "gain": -12
+    },
+    {
+     "at": 29.35,
+     "name": "pop",
+     "gain": -16
+    },
+    {
+     "at": 32.02,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "captions": true
+  }
+ ],
+ "music": [
+  {
+   "start": 0,
+   "end": 29.42,
+   "mood": "playful",
+   "intensity": 0.45
+  },
+  {
+   "start": 29.42,
+   "end": 101.06,
+   "mood": "wonder",
+   "intensity": 0.45
+  },
+  {
+   "start": 101.06,
+   "end": 195.96,
+   "mood": "hopeful",
+   "intensity": 0.45
+  },
+  {
+   "start": 195.96,
+   "end": 287.21,
+   "mood": "tension",
+   "intensity": 0.45
+  },
+  {
+   "start": 287.21,
+   "end": 371.93,
+   "mood": "mystery",
+   "intensity": 0.45
+  },
+  {
+   "start": 371.93,
+   "end": 455.8,
+   "mood": "wonder",
+   "intensity": 0.45
+  },
+  {
+   "start": 455.8,
+   "end": 496.259,
+   "mood": "playful",
+   "intensity": 0.5
+  }
+ ]
+}
