@@ -1,0 +1,1086 @@
+{
+ "lines": [
+  {
+   "who": "PIP",
+   "text": "Noooo! It froze! Right before the best part!",
+   "start": 0.08,
+   "end": 2.146,
+   "section": "HOOK"
+  },
+  {
+   "who": "INK",
+   "text": "What's wrong?",
+   "start": 2.286,
+   "end": 2.953,
+   "section": "HOOK"
+  },
+  {
+   "who": "PIP",
+   "text": "The internet is gone! Ink, do something! This is an emergency!",
+   "start": 3.093,
+   "end": 6.209,
+   "section": "HOOK"
+  },
+  {
+   "who": "INK",
+   "text": "It's been gone for ten seconds.",
+   "start": 6.349,
+   "end": 7.841,
+   "section": "HOOK"
+  },
+  {
+   "who": "PIP",
+   "text": "Ten very long seconds.",
+   "start": 7.981,
+   "end": 9.172,
+   "section": "HOOK"
+  },
+  {
+   "who": "INK",
+   "text": "Okay. But what if it didn't come back for ten seconds? What if the whole internet shut down for a month?",
+   "start": 9.312,
+   "end": 14.339,
+   "section": "HOOK"
+  },
+  {
+   "who": "PIP",
+   "text": "A month? For everyone? That's impossible.",
+   "start": 14.479,
+   "end": 16.378,
+   "section": "HOOK"
+  },
+  {
+   "who": "INK",
+   "text": "About six billion people use the internet now. That's three out of every four humans on Earth.",
+   "start": 16.518,
+   "end": 21.564,
+   "section": "HOOK"
+  },
+  {
+   "who": "PIP",
+   "text": "And all of them would be staring at a frozen video. Like me.",
+   "start": 21.704,
+   "end": 24.442,
+   "section": "HOOK"
+  },
+  {
+   "who": "INK",
+   "text": "Let's find out what would really happen. But first, we need to know where the internet actually is.",
+   "start": 24.582,
+   "end": 29.29,
+   "section": "HOOK"
+  },
+  {
+   "who": "PIP",
+   "text": "That's easy. It's in the sky. It comes from satellites!",
+   "start": 29.43,
+   "end": 32.062,
+   "section": "HOOK"
+  },
+  {
+   "who": "PIP",
+   "text": "Wait, why are we at the bottom of the ocean? I said satellites!",
+   "start": 32.562,
+   "end": 35.539,
+   "section": "TITLE"
+  },
+  {
+   "who": "INK",
+   "text": "You see, almost all the internet traffic between continents doesn't fly through space. It travels along cables like this one, lying on the sea floor.",
+   "start": 35.679,
+   "end": 43.815,
+   "section": "TITLE"
+  },
+  {
+   "who": "PIP",
+   "text": "This? It's as thin as a garden hose!",
+   "start": 43.955,
+   "end": 45.503,
+   "section": "TITLE"
+  },
+  {
+   "who": "INK",
+   "text": "In the deep sea, that's about right. And inside are glass threads as thin as a hair.",
+   "start": 45.643,
+   "end": 49.71,
+   "section": "TITLE"
+  },
+  {
+   "who": "PIP",
+   "text": "Glass? How do you send a video through glass?",
+   "start": 49.85,
+   "end": 51.77,
+   "section": "TITLE"
+  },
+  {
+   "who": "INK",
+   "text": "With light. Tiny flashes of laser light, billions every second. Each flash is a little piece of your video.",
+   "start": 51.91,
+   "end": 57.783,
+   "section": "TITLE"
+  },
+  {
+   "who": "PIP",
+   "text": "How fast does it go?",
+   "start": 57.923,
+   "end": 58.892,
+   "section": "TITLE"
+  },
+  {
+   "who": "INK",
+   "text": "Inside the glass, light travels about two hundred thousand kilometres every second. It could cross the Atlantic in a few hundredths of a second.",
+   "start": 59.032,
+   "end": 66.581,
+   "section": "TITLE"
+  },
+  {
+   "who": "PIP",
+   "text": "Okay, but there must be a lot of them.",
+   "start": 66.721,
+   "end": 68.192,
+   "section": "TITLE"
+  },
+  {
+   "who": "INK",
+   "text": "There are more than six hundred cables, working or planned. Together, more than one and a half million kilometres long.",
+   "start": 68.332,
+   "end": 74.421,
+   "section": "TITLE"
+  },
+  {
+   "who": "PIP",
+   "text": "How much is that?",
+   "start": 74.561,
+   "end": 75.383,
+   "section": "TITLE"
+  },
+  {
+   "who": "INK",
+   "text": "Enough to wrap around the Earth about thirty-seven times.",
+   "start": 75.523,
+   "end": 78.431,
+   "section": "TITLE"
+  },
+  {
+   "who": "PIP",
+   "text": "And satellites?",
+   "start": 78.571,
+   "end": 79.275,
+   "section": "TITLE"
+  },
+  {
+   "who": "INK",
+   "text": "They help ships, planes and faraway places. But they carry only a tiny slice of the traffic between continents.",
+   "start": 79.415,
+   "end": 85.729,
+   "section": "TITLE"
+  },
+  {
+   "who": "PIP",
+   "text": "Then the internet is basically a giant underwater spaghetti.",
+   "start": 85.869,
+   "end": 88.814,
+   "section": "TITLE"
+  },
+  {
+   "who": "INK",
+   "text": "A very fast spaghetti.",
+   "start": 88.954,
+   "end": 90.089,
+   "section": "TITLE"
+  },
+  {
+   "who": "PIP",
+   "text": "But how did it get down here? Did somebody swim with it?",
+   "start": 90.229,
+   "end": 92.546,
+   "section": "TITLE"
+  },
+  {
+   "who": "INK",
+   "text": "Special ships carry thousands of kilometres of cable in giant tanks, and slowly let it out as they sail across the ocean.",
+   "start": 92.686,
+   "end": 99.083,
+   "section": "TITLE"
+  },
+  {
+   "who": "PIP",
+   "text": "Like a spider spinning a web. But the spider is a ship.",
+   "start": 99.223,
+   "end": 101.81,
+   "section": "TITLE"
+  },
+  {
+   "who": "INK",
+   "text": "And near the coast, where the water is shallow, the cable gets thick metal armour and is buried under the sand.",
+   "start": 101.95,
+   "end": 107.263,
+   "section": "TITLE"
+  },
+  {
+   "who": "PIP",
+   "text": "Armour for a cable. Fancy.",
+   "start": 107.403,
+   "end": 108.865,
+   "section": "TITLE"
+  },
+  {
+   "who": "PIP",
+   "text": "Ink! A shark! It's going to bite the internet!",
+   "start": 109.365,
+   "end": 111.239,
+   "section": "THE SHARK MYTH"
+  },
+  {
+   "who": "INK",
+   "text": "That's a famous story. People say sharks are always chewing through internet cables.",
+   "start": 111.379,
+   "end": 115.888,
+   "section": "THE SHARK MYTH"
+  },
+  {
+   "who": "PIP",
+   "text": "Are they?",
+   "start": 116.028,
+   "end": 116.457,
+   "section": "THE SHARK MYTH"
+  },
+  {
+   "who": "INK",
+   "text": "Almost never. In one study, from two thousand seven to two thousand fourteen, fish bites, sharks included, caused zero cable breaks.",
+   "start": 116.597,
+   "end": 124.411,
+   "section": "THE SHARK MYTH"
+  },
+  {
+   "who": "PIP",
+   "text": "Zero? Poor shark. Everybody blames him.",
+   "start": 124.551,
+   "end": 126.604,
+   "section": "THE SHARK MYTH"
+  },
+  {
+   "who": "INK",
+   "text": "The real troublemakers are up there. Fishing nets dragged along the bottom, and ships dropping their anchors.",
+   "start": 126.744,
+   "end": 132.335,
+   "section": "THE SHARK MYTH"
+  },
+  {
+   "who": "PIP",
+   "text": "The anchors? Seriously?",
+   "start": 132.475,
+   "end": 133.6,
+   "section": "THE SHARK MYTH"
+  },
+  {
+   "who": "INK",
+   "text": "Together, they cause about two thirds of all the damage. There are roughly two hundred cable faults every year.",
+   "start": 133.74,
+   "end": 139.241,
+   "section": "THE SHARK MYTH"
+  },
+  {
+   "who": "PIP",
+   "text": "Two hundred! So the internet breaks all the time?",
+   "start": 139.381,
+   "end": 141.531,
+   "section": "THE SHARK MYTH"
+  },
+  {
+   "who": "INK",
+   "text": "Little bits of it do. And special repair ships sail out and fix them.",
+   "start": 141.671,
+   "end": 145.134,
+   "section": "THE SHARK MYTH"
+  },
+  {
+   "who": "PIP",
+   "text": "How do you fix a cable at the bottom of the ocean?",
+   "start": 145.274,
+   "end": 147.467,
+   "section": "THE SHARK MYTH"
+  },
+  {
+   "who": "INK",
+   "text": "The ship lowers a big hook, grabs the cable, and pulls it all the way up to the deck. Then workers join the glass threads back together and lower it down again.",
+   "start": 147.607,
+   "end": 156.066,
+   "section": "THE SHARK MYTH"
+  },
+  {
+   "who": "PIP",
+   "text": "That's like fishing for the internet.",
+   "start": 156.206,
+   "end": 157.518,
+   "section": "THE SHARK MYTH"
+  },
+  {
+   "who": "INK",
+   "text": "Exactly. And because there are so many cables, the traffic just takes another path.",
+   "start": 157.658,
+   "end": 161.624,
+   "section": "THE SHARK MYTH"
+  },
+  {
+   "who": "PIP",
+   "text": "So one broken cable can't switch off the world.",
+   "start": 161.764,
+   "end": 164.04,
+   "section": "THE SHARK MYTH"
+  },
+  {
+   "who": "INK",
+   "text": "Not even close. Remember that, it's important for later.",
+   "start": 164.18,
+   "end": 167.018,
+   "section": "THE SHARK MYTH"
+  },
+  {
+   "who": "PIP",
+   "text": "Brrr! Where are we now? It's freezing!",
+   "start": 169.018,
+   "end": 171.11,
+   "section": "mid-roll"
+  },
+  {
+   "who": "INK",
+   "text": "This is a data center. When you watch a video, it's stored on computers like these.",
+   "start": 171.25,
+   "end": 175.612,
+   "section": "mid-roll"
+  },
+  {
+   "who": "PIP",
+   "text": "I thought my videos were in the cloud.",
+   "start": 175.752,
+   "end": 177.269,
+   "section": "mid-roll"
+  },
+  {
+   "who": "INK",
+   "text": "This is the cloud. The cloud is just other people's computers, in giant buildings like this one.",
+   "start": 177.409,
+   "end": 182.72,
+   "section": "mid-roll"
+  },
+  {
+   "who": "PIP",
+   "text": "Why is it so cold?",
+   "start": 182.86,
+   "end": 183.821,
+   "section": "mid-roll"
+  },
+  {
+   "who": "INK",
+   "text": "Thousands of computers get hot, so huge fans and coolers run day and night.",
+   "start": 183.961,
+   "end": 187.935,
+   "section": "mid-roll"
+  },
+  {
+   "who": "PIP",
+   "text": "How many of these buildings are there?",
+   "start": 188.075,
+   "end": 189.516,
+   "section": "mid-roll"
+  },
+  {
+   "who": "INK",
+   "text": "Thousands, all over the world. Some are as big as several football fields.",
+   "start": 189.656,
+   "end": 193.471,
+   "section": "mid-roll"
+  },
+  {
+   "who": "PIP",
+   "text": "And they all hold videos?",
+   "start": 193.611,
+   "end": 194.658,
+   "section": "mid-roll"
+  },
+  {
+   "who": "INK",
+   "text": "Videos, photos, messages, games, maps, homework. Almost everything you do online lives in a place like this.",
+   "start": 194.798,
+   "end": 201.218,
+   "section": "mid-roll"
+  },
+  {
+   "who": "PIP",
+   "text": "So when I send a photo to Grandma, it comes here first?",
+   "start": 201.358,
+   "end": 203.904,
+   "section": "mid-roll"
+  },
+  {
+   "who": "INK",
+   "text": "Often, yes. Through cables, into a building like this, and back out to her phone. In less than a second.",
+   "start": 204.044,
+   "end": 209.449,
+   "section": "mid-roll"
+  },
+  {
+   "who": "PIP",
+   "text": "Who keeps all these computers running?",
+   "start": 209.589,
+   "end": 211.124,
+   "section": "mid-roll"
+  },
+  {
+   "who": "INK",
+   "text": "Engineers check them day and night. When one computer breaks, another one takes over, so your video doesn't stop.",
+   "start": 211.264,
+   "end": 217.401,
+   "section": "mid-roll"
+  },
+  {
+   "who": "PIP",
+   "text": "Like a team with lots of substitutes.",
+   "start": 217.541,
+   "end": 219.275,
+   "section": "mid-roll"
+  },
+  {
+   "who": "PIP",
+   "text": "And who built the very first internet?",
+   "start": 219.355,
+   "end": 220.859,
+   "section": "mid-roll"
+  },
+  {
+   "who": "INK",
+   "text": "It started as a small network in America. In nineteen sixty-nine, scientists tried to send the first message between two computers. The word was \"login\".",
+   "start": 220.999,
+   "end": 229.864,
+   "section": "mid-roll"
+  },
+  {
+   "who": "PIP",
+   "text": "Did it work?",
+   "start": 230.004,
+   "end": 230.589,
+   "section": "mid-roll"
+  },
+  {
+   "who": "INK",
+   "text": "The computer got two letters, L and O, and then it crashed.",
+   "start": 230.729,
+   "end": 233.751,
+   "section": "mid-roll"
+  },
+  {
+   "who": "PIP",
+   "text": "So the first message on the internet was \"LO\"?",
+   "start": 233.891,
+   "end": 235.967,
+   "section": "mid-roll"
+  },
+  {
+   "who": "INK",
+   "text": "Like \"lo and behold\". Not a bad start.",
+   "start": 236.107,
+   "end": 238.203,
+   "section": "mid-roll"
+  },
+  {
+   "who": "PIP",
+   "text": "Okay, Ink. Now switch it all off. For one month. I'm ready.",
+   "start": 238.343,
+   "end": 241.0,
+   "section": "mid-roll"
+  },
+  {
+   "who": "INK",
+   "text": "Three, two, one!",
+   "start": 241.14,
+   "end": 242.014,
+   "section": "mid-roll"
+  },
+  {
+   "who": "PIP",
+   "text": "Everything is dark! Ink, my phone says \"no connection\"!",
+   "start": 242.514,
+   "end": 245.191,
+   "section": "DAY ONE"
+  },
+  {
+   "who": "INK",
+   "text": "Day one. Messages, video calls, games, all gone. But the first big problem isn't games.",
+   "start": 245.331,
+   "end": 250.642,
+   "section": "DAY ONE"
+  },
+  {
+   "who": "PIP",
+   "text": "What could be worse than no games?",
+   "start": 250.782,
+   "end": 252.022,
+   "section": "DAY ONE"
+  },
+  {
+   "who": "INK",
+   "text": "Paying for things. Most card payments are checked over the network in a second or two.",
+   "start": 252.162,
+   "end": 256.326,
+   "section": "DAY ONE"
+  },
+  {
+   "who": "PIP",
+   "text": "So I can't buy a sandwich?",
+   "start": 256.466,
+   "end": 257.704,
+   "section": "DAY ONE"
+  },
+  {
+   "who": "INK",
+   "text": "Only if you have cash. Some card machines can work offline for a while, but many can't. And cash machines need the network too.",
+   "start": 257.844,
+   "end": 264.86,
+   "section": "DAY ONE"
+  },
+  {
+   "who": "PIP",
+   "text": "I have three coins and a button.",
+   "start": 265.0,
+   "end": 266.256,
+   "section": "DAY ONE"
+  },
+  {
+   "who": "INK",
+   "text": "Then you're richer than most people on that first day.",
+   "start": 266.396,
+   "end": 268.805,
+   "section": "DAY ONE"
+  },
+  {
+   "who": "PIP",
+   "text": "What about buses and trains?",
+   "start": 268.945,
+   "end": 270.128,
+   "section": "DAY ONE"
+  },
+  {
+   "who": "INK",
+   "text": "Most would still run. But the screens that show when the next bus is coming might go blank, and you'd need a paper ticket.",
+   "start": 270.268,
+   "end": 276.391,
+   "section": "DAY ONE"
+  },
+  {
+   "who": "PIP",
+   "text": "Okay, I'll just walk home. My map app will show me the way.",
+   "start": 276.531,
+   "end": 279.162,
+   "section": "DAY ONE"
+  },
+  {
+   "who": "INK",
+   "text": "Here's a surprise. Your phone still knows where you are.",
+   "start": 279.302,
+   "end": 282.003,
+   "section": "DAY ONE"
+  },
+  {
+   "who": "PIP",
+   "text": "Really? Without the internet?",
+   "start": 282.143,
+   "end": 283.334,
+   "section": "DAY ONE"
+  },
+  {
+   "who": "INK",
+   "text": "The location comes from navigation satellites. They don't need the internet at all. But the map itself usually comes from the internet. So if you didn't save it before...",
+   "start": 283.474,
+   "end": 292.257,
+   "section": "DAY ONE"
+  },
+  {
+   "who": "PIP",
+   "text": "I'm a blue dot in a white emptiness.",
+   "start": 292.397,
+   "end": 293.975,
+   "section": "DAY ONE"
+  },
+  {
+   "who": "INK",
+   "text": "Exactly.",
+   "start": 294.115,
+   "end": 294.738,
+   "section": "DAY ONE"
+  },
+  {
+   "who": "PIP",
+   "text": "Can I at least call my mum?",
+   "start": 294.878,
+   "end": 296.046,
+   "section": "DAY ONE"
+  },
+  {
+   "who": "INK",
+   "text": "Ordinary phone calls might still work in many places. But the lines would be jammed, because everybody would be calling at the same time.",
+   "start": 296.186,
+   "end": 303.479,
+   "section": "DAY ONE"
+  },
+  {
+   "who": "PIP",
+   "text": "Everyone shouting, \"Is your internet working?\"",
+   "start": 303.619,
+   "end": 305.533,
+   "section": "DAY ONE"
+  },
+  {
+   "who": "INK",
+   "text": "Pretty much.",
+   "start": 305.673,
+   "end": 306.342,
+   "section": "DAY ONE"
+  },
+  {
+   "who": "PIP",
+   "text": "What about shops? Will they run out of food?",
+   "start": 306.842,
+   "end": 308.566,
+   "section": "WEEK ONE"
+  },
+  {
+   "who": "INK",
+   "text": "Shops order new food through computer systems. Trucks, ships and warehouses plan their routes online.",
+   "start": 308.706,
+   "end": 314.203,
+   "section": "WEEK ONE"
+  },
+  {
+   "who": "PIP",
+   "text": "So they'd have to do it by phone? Or on paper?",
+   "start": 314.343,
+   "end": 316.376,
+   "section": "WEEK ONE"
+  },
+  {
+   "who": "INK",
+   "text": "Some of it. Many phone calls still go through, but things would be slow and messy for a while.",
+   "start": 316.516,
+   "end": 321.069,
+   "section": "WEEK ONE"
+  },
+  {
+   "who": "PIP",
+   "text": "Would the supermarket shelves be empty?",
+   "start": 321.209,
+   "end": 322.724,
+   "section": "WEEK ONE"
+  },
+  {
+   "who": "INK",
+   "text": "Not right away. But some shelves might get gaps, because deliveries would arrive late.",
+   "start": 322.864,
+   "end": 327.105,
+   "section": "WEEK ONE"
+  },
+  {
+   "who": "PIP",
+   "text": "What about school?",
+   "start": 327.245,
+   "end": 327.945,
+   "section": "WEEK ONE"
+  },
+  {
+   "who": "INK",
+   "text": "Homework sites, online lessons, all offline. Lots of offices would stop too. Their files are in the cloud.",
+   "start": 328.085,
+   "end": 334.062,
+   "section": "WEEK ONE"
+  },
+  {
+   "who": "PIP",
+   "text": "In that freezing room we saw.",
+   "start": 334.202,
+   "end": 335.339,
+   "section": "WEEK ONE"
+  },
+  {
+   "who": "INK",
+   "text": "Right. But radio and TV still come through the air, so news would still reach people.",
+   "start": 335.479,
+   "end": 339.874,
+   "section": "WEEK ONE"
+  },
+  {
+   "who": "PIP",
+   "text": "So everybody would listen to the radio like in the old days.",
+   "start": 340.014,
+   "end": 342.768,
+   "section": "WEEK ONE"
+  },
+  {
+   "who": "INK",
+   "text": "And talk to their neighbours more. Read paper books. Write real letters.",
+   "start": 342.908,
+   "end": 346.49,
+   "section": "WEEK ONE"
+  },
+  {
+   "who": "PIP",
+   "text": "With stamps? How exciting.",
+   "start": 346.63,
+   "end": 347.784,
+   "section": "WEEK ONE"
+  },
+  {
+   "who": "PIP",
+   "text": "And my video games?",
+   "start": 347.864,
+   "end": 348.801,
+   "section": "WEEK ONE"
+  },
+  {
+   "who": "INK",
+   "text": "Games already on your console would still work. But playing with friends online, updates, new levels, all gone.",
+   "start": 348.941,
+   "end": 354.762,
+   "section": "WEEK ONE"
+  },
+  {
+   "who": "PIP",
+   "text": "So it's just me against the computer. For a whole month.",
+   "start": 354.902,
+   "end": 357.237,
+   "section": "WEEK ONE"
+  },
+  {
+   "who": "INK",
+   "text": "The computer won't complain.",
+   "start": 357.377,
+   "end": 358.696,
+   "section": "WEEK ONE"
+  },
+  {
+   "who": "PIP",
+   "text": "And after a few weeks? Would everyone just give up?",
+   "start": 359.196,
+   "end": 361.236,
+   "section": "WEEK FOUR"
+  },
+  {
+   "who": "INK",
+   "text": "People are good at finding old tricks. Shops would take cash and write orders on paper.",
+   "start": 361.376,
+   "end": 365.812,
+   "section": "WEEK FOUR"
+  },
+  {
+   "who": "PIP",
+   "text": "And how would I meet my friends without texting them?",
+   "start": 365.952,
+   "end": 367.971,
+   "section": "WEEK FOUR"
+  },
+  {
+   "who": "INK",
+   "text": "You'd agree on a time and a place in advance. Because you can't send \"where are you?\"",
+   "start": 368.111,
+   "end": 371.879,
+   "section": "WEEK FOUR"
+  },
+  {
+   "who": "PIP",
+   "text": "Like a secret spy meeting! Under the big clock, at three o'clock sharp!",
+   "start": 372.019,
+   "end": 375.311,
+   "section": "WEEK FOUR"
+  },
+  {
+   "who": "INK",
+   "text": "Libraries would be full. Board games would sell out.",
+   "start": 375.451,
+   "end": 378.048,
+   "section": "WEEK FOUR"
+  },
+  {
+   "who": "PIP",
+   "text": "But I'd miss my cousin who lives far away.",
+   "start": 378.188,
+   "end": 380.049,
+   "section": "WEEK FOUR"
+  },
+  {
+   "who": "INK",
+   "text": "Then you'd write her a letter. A real one, on paper. It might take a few days to arrive.",
+   "start": 380.189,
+   "end": 384.849,
+   "section": "WEEK FOUR"
+  },
+  {
+   "who": "PIP",
+   "text": "A few days! By then I'd forget what I wrote.",
+   "start": 384.989,
+   "end": 387.004,
+   "section": "WEEK FOUR"
+  },
+  {
+   "who": "INK",
+   "text": "That's what made letters special. You had to really think about what to say.",
+   "start": 387.144,
+   "end": 390.522,
+   "section": "WEEK FOUR"
+  },
+  {
+   "who": "PIP",
+   "text": "Has a whole country ever been offline for a month?",
+   "start": 391.022,
+   "end": 393.174,
+   "section": "A REAL MONTH OFFLINE"
+  },
+  {
+   "who": "INK",
+   "text": "Yes. In January twenty twenty-two, an underwater volcano near Tonga, in the Pacific, erupted. It was so loud it was heard as far away as Alaska.",
+   "start": 393.314,
+   "end": 402.368,
+   "section": "A REAL MONTH OFFLINE"
+  },
+  {
+   "who": "PIP",
+   "text": "And the cable?",
+   "start": 402.508,
+   "end": 403.138,
+   "section": "A REAL MONTH OFFLINE"
+  },
+  {
+   "who": "INK",
+   "text": "The only cable connecting Tonga to the world was smashed. About eighty kilometres of it was torn into pieces and buried in ash and mud.",
+   "start": 403.278,
+   "end": 410.75,
+   "section": "A REAL MONTH OFFLINE"
+  },
+  {
+   "who": "PIP",
+   "text": "Oh no. What did people do?",
+   "start": 410.89,
+   "end": 412.211,
+   "section": "A REAL MONTH OFFLINE"
+  },
+  {
+   "who": "INK",
+   "text": "For a while, only a handful of satellite links worked. Calls and messages were very limited.",
+   "start": 412.351,
+   "end": 417.428,
+   "section": "A REAL MONTH OFFLINE"
+  },
+  {
+   "who": "PIP",
+   "text": "How long did it last?",
+   "start": 417.568,
+   "end": 418.589,
+   "section": "A REAL MONTH OFFLINE"
+  },
+  {
+   "who": "INK",
+   "text": "Thirty-eight days. A repair ship had to pull the pieces up from water about two and a half kilometres deep.",
+   "start": 418.729,
+   "end": 424.128,
+   "section": "A REAL MONTH OFFLINE"
+  },
+  {
+   "who": "PIP",
+   "text": "Was it hard to find them?",
+   "start": 424.268,
+   "end": 425.229,
+   "section": "A REAL MONTH OFFLINE"
+  },
+  {
+   "who": "INK",
+   "text": "Very. One piece had been pushed five kilometres away. Another was buried under thirty centimetres of mud.",
+   "start": 425.369,
+   "end": 431.023,
+   "section": "A REAL MONTH OFFLINE"
+  },
+  {
+   "who": "PIP",
+   "text": "That's more than a month! Like our experiment.",
+   "start": 431.163,
+   "end": 433.149,
+   "section": "A REAL MONTH OFFLINE"
+  },
+  {
+   "who": "INK",
+   "text": "And when the internet came back, families finally got to check on each other.",
+   "start": 433.289,
+   "end": 436.925,
+   "section": "A REAL MONTH OFFLINE"
+  },
+  {
+   "who": "PIP",
+   "text": "So could someone really switch off the whole internet with one big button?",
+   "start": 437.425,
+   "end": 440.432,
+   "section": "THE TWIST"
+  },
+  {
+   "who": "INK",
+   "text": "Here's the twist. There is no big button.",
+   "start": 440.572,
+   "end": 442.581,
+   "section": "THE TWIST"
+  },
+  {
+   "who": "PIP",
+   "text": "There's no off switch?",
+   "start": 442.721,
+   "end": 443.651,
+   "section": "THE TWIST"
+  },
+  {
+   "who": "INK",
+   "text": "The internet is a web of millions of networks. If one road breaks, the data takes another road.",
+   "start": 443.791,
+   "end": 449.081,
+   "section": "THE TWIST"
+  },
+  {
+   "who": "PIP",
+   "text": "Who made it like that?",
+   "start": 449.221,
+   "end": 450.042,
+   "section": "THE TWIST"
+  },
+  {
+   "who": "INK",
+   "text": "The scientists who built the early internet. They designed it so messages could find a new route if part of the network was broken.",
+   "start": 450.182,
+   "end": 456.728,
+   "section": "THE TWIST"
+  },
+  {
+   "who": "PIP",
+   "text": "Like water going around a rock.",
+   "start": 456.868,
+   "end": 458.222,
+   "section": "THE TWIST"
+  },
+  {
+   "who": "INK",
+   "text": "Exactly. One country or one cable can go dark. But switching off the whole planet at once? Almost impossible.",
+   "start": 458.362,
+   "end": 464.685,
+   "section": "THE TWIST"
+  },
+  {
+   "who": "PIP",
+   "text": "So the internet is tougher than it looks.",
+   "start": 464.825,
+   "end": 466.361,
+   "section": "THE TWIST"
+  },
+  {
+   "who": "INK",
+   "text": "Much tougher. Hundreds of cables, thousands of buildings and lots of repair ships keep it running every single day.",
+   "start": 466.501,
+   "end": 472.443,
+   "section": "THE TWIST"
+  },
+  {
+   "who": "PIP",
+   "text": "Then I take back what I said about the shark.",
+   "start": 472.583,
+   "end": 474.35,
+   "section": "THE TWIST"
+  },
+  {
+   "who": "INK",
+   "text": "The shark will be very happy.",
+   "start": 474.49,
+   "end": 475.802,
+   "section": "THE TWIST"
+  },
+  {
+   "who": "PIP",
+   "text": "Good. Because I just realised something.",
+   "start": 475.942,
+   "end": 477.524,
+   "section": "THE TWIST"
+  },
+  {
+   "who": "INK",
+   "text": "What?",
+   "start": 477.664,
+   "end": 478.084,
+   "section": "THE TWIST"
+  },
+  {
+   "who": "PIP",
+   "text": "I didn't touch my tablet for the whole episode. And this game is actually fun.",
+   "start": 478.224,
+   "end": 481.913,
+   "section": "THE TWIST"
+  },
+  {
+   "who": "INK",
+   "text": "Maybe that's the real lesson.",
+   "start": 482.053,
+   "end": 483.359,
+   "section": "THE TWIST"
+  },
+  {
+   "who": "PIP",
+   "text": "Don't get used to it. Hey, you! If you liked this, subscribe to Ink and Pip!",
+   "start": 483.499,
+   "end": 486.956,
+   "section": "THE TWIST"
+  },
+  {
+   "who": "INK",
+   "text": "And tell us in the comments what we should switch off next.",
+   "start": 487.096,
+   "end": 489.627,
+   "section": "THE TWIST"
+  },
+  {
+   "who": "PIP",
+   "text": "Not the internet! I need to watch the end of my video!",
+   "start": 489.767,
+   "end": 492.182,
+   "section": "THE TWIST"
+  }
+ ],
+ "sections": [
+  {
+   "title": "HOOK",
+   "t": 0.08
+  },
+  {
+   "title": "TITLE",
+   "t": 32.562
+  },
+  {
+   "title": "THE SHARK MYTH",
+   "t": 109.365
+  },
+  {
+   "title": "mid-roll",
+   "t": 169.018
+  },
+  {
+   "title": "DAY ONE",
+   "t": 242.514
+  },
+  {
+   "title": "WEEK ONE",
+   "t": 306.842
+  },
+  {
+   "title": "WEEK FOUR",
+   "t": 359.196
+  },
+  {
+   "title": "A REAL MONTH OFFLINE",
+   "t": 391.022
+  },
+  {
+   "title": "THE TWIST",
+   "t": 437.425
+  }
+ ],
+ "duration": 495.682
+}
